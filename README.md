@@ -2,7 +2,7 @@
 
 **Developer focused on data and AI applications.** I build Python pipelines that turn unstructured text into reliable, queryable data with LLMs, and the full-stack apps that put that data in front of people.
 
-📍 Naples, Italy · 🇪🇺 Portuguese citizen (EU work rights, no sponsorship needed) · Open to data / AI roles, on-site in Naples or remote
+📍 Naples, Italy · Open to remote data / AI roles worldwide (English-speaking teams)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/luis-quintas-neto/)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:luispeixotoneto@gmail.com)
