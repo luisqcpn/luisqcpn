@@ -13,6 +13,7 @@
 
 | Project | What it does | Stack |
 |---|---|---|
+| [**Who earns from short-term rentals?**](https://github.com/luisqcpn/airbnb-market-analysis) · [dashboard](https://luisqcpn.github.io/airbnb-market-analysis/) | SQL analysis of 36k active Airbnb listings in Naples, Lisbon and Barcelona: how much revenue goes to professional hosts | SQL · DuckDB · Python · HTML/SVG |
 | [**Contract Intelligence Pipeline**](https://github.com/luisqcpn/pipeline_ext_LLM) | Extracts typed, validated fields and a risk score from unstructured legal contracts, exported as a clean dataset | Python · Gemini API · Pydantic v2 · pandas |
 | [**RAG over Data Governance docs**](https://github.com/luisqcpn/retrieval-augmented-generation) | Answers questions about internal data-governance and LGPD (Brazil's GDPR) policies, grounded in retrieved sources, with retrieval quality measured on a test set | Python · embeddings · NumPy · Gemini API |
 | [**DevHub Dashboard**](https://github.com/luisqcpn/dev-hub-dashboard) | Modular dashboard with typed API data, global state and unit tests | Next.js · React · TypeScript · Zustand · Jest |
@@ -20,7 +21,7 @@
 
 ### Toolbox
 
-**Data & AI:** Python, pandas, NumPy, SQL, Pydantic, LLM APIs (structured output, embeddings, RAG)
+**Data & AI:** Python, SQL (DuckDB), pandas, NumPy, Pydantic, LLM APIs (structured output, embeddings, RAG)
 **Web:** TypeScript, React, Next.js, Prisma, HTML/CSS
 **Engineering:** Git, testing (pytest, Jest), AWS (EC2, CloudFormation), gRPC
 
